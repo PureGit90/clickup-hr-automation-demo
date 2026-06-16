@@ -1,0 +1,59 @@
+[
+  {
+    "submission_id": "SUB-1001",
+    "employee_name": "Daniela Restrepo",
+    "site": "Westgate Express Wash",
+    "role": "Site Attendant",
+    "start_date": "2026-06-22",
+    "manager": "Marcus Heller",
+    "request_type": "onboarding"
+  },
+  {
+    "submission_id": "SUB-1002",
+    "employee_name": "Tyler Brooks",
+    "site": "Riverside Auto Spa",
+    "role": "Shift Lead",
+    "start_date": "2026-06-29",
+    "manager": "Priya Nair",
+    "request_type": "onboarding"
+  },
+  {
+    "submission_id": "SUB-1003",
+    "employee_name": "Daniela Restrepo",
+    "site": "Westgate Express Wash",
+    "role": "Site Attendant",
+    "start_date": "2026-06-22",
+    "manager": "Marcus Heller",
+    "request_type": "change_request",
+    "change_details": "Update direct deposit bank account"
+  },
+  {
+    "submission_id": "SUB-1004",
+    "employee_name": "Omar Faisal",
+    "site": "Sunset Hand Wash Co.",
+    "role": "General Manager",
+    "start_date": "2026-07-06",
+    "manager": "Jenna Vasquez",
+    "request_type": "onboarding"
+  },
+  {
+    "submission_id": "SUB-1005",
+    "employee_name": "Renee Castillo",
+    "site": "Riverside Auto Spa",
+    "role": "Detail Technician",
+    "start_date": "2026-06-15",
+    "manager": "Priya Nair",
+    "request_type": "compliance_doc",
+    "compliance_doc_type": "Forklift certification renewal"
+  },
+  {
+    "submission_id": "SUB-1006",
+    "employee_name": "Marcus Heller",
+    "site": "Westgate Express Wash",
+    "role": "Site Manager",
+    "start_date": "2026-01-12",
+    "manager": "Jenna Vasquez",
+    "request_type": "compliance_doc",
+    "compliance_doc_type": "I-9 re-verification"
+  }
+]
